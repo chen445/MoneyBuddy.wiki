@@ -1,7 +1,10 @@
-Technologies and Technical Challenges We Used:
+## Technologies
 
-* MongoDB;
-* Node.JS;
-* React and Redux JS;
+* MongoDB
+* Node.JS
+* React and Redux
 * Express JS
 * HTML CSS
+
+
+
