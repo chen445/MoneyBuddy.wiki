@@ -1,12 +1,9 @@
 # Group Members and Work Breakdown
 
-* day 1
+* Setup skeleton, User Auth and database (1 day);
 
-    * Setup the skeleton of the project;
-    * Setup the database and backend routes;
-    * Finish User Auth;
+* Frontend Route, work on category (1 day);
 
-* day 2
+* User transaction input (1 day);
 
-    * 
-    * 
+* Icon unlock and reward (2 days);
