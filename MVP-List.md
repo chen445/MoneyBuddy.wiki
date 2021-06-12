@@ -1,4 +1,4 @@
-## MVP List --
+
 
 1. User can enter an expense with category, price, description can be optional and date, and income. 
  
